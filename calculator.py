@@ -47,6 +47,7 @@ def factorial(n: int) -> int:
     if n < 0:
         raise ValueError("Cannot compute factorial of negative number")
     if n == 0:
+        # Bug: should return 1
         return 1
     result = 1
     for i in range(1, n + 1):
